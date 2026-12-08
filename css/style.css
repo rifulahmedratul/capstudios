@@ -1,0 +1,150 @@
+/* ========================================================================= */
+/* Video Caption & Color Studio — Main Stylesheet                            */
+/* Developed by Riful Ahmed Ratul                                            */
+/* ========================================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #090B10;
+    color: #F3F4F6;
+    font-family: 'Inter', 'Hind Siliguri', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Sleek Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #090B10;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #252E42;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #384664;
+}
+
+/* Custom Range Sliders (WebKit & Firefox) */
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: #1E2536;
+    height: 5px;
+    border-radius: 999px;
+    outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+    border: 2px solid #090B10;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    background: #FF1E42;
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+    border: 2px solid #090B10;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+    transform: scale(1.2);
+    background: #FF1E42;
+}
+
+/* Custom Color Picker Swatch */
+input[type="color"] {
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+    border: 2px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px;
+}
+
+input[type="color"]::-moz-color-swatch {
+    border: 2px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px;
+}
+
+/* Studio Backdrop Scenes */
+.bg-scene-crimson {
+    background: radial-gradient(circle at 65% 32%, #A65259 0%, #6E3037 55%, #3B161B 100%);
+}
+
+.bg-scene-dark {
+    background: radial-gradient(circle at 55% 28%, #2E323D 0%, #161820 55%, #0A0B0F 100%);
+}
+
+.bg-scene-hoodie {
+    background: radial-gradient(circle at 50% 42%, #EFE2C4 0%, #D5C199 58%, #9B8662 100%);
+}
+
+/* Preset Card Miniature Backdrop */
+.preset-mini-stage {
+    background: radial-gradient(circle at 50% 25%, #2B3142 0%, #151924 68%, #0D1018 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Gradient Text Clipping */
+.text-gradient-clip {
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Drag-Over Highlight */
+.drag-active {
+    outline: 2px dashed #38BDF8 !important;
+    outline-offset: -4px;
+    background-color: rgba(56, 189, 248, 0.08) !important;
+}
+
+/* Safe-Zone Danger Hatching */
+.safezone-danger-zone {
+    background: repeating-linear-gradient(
+        -45deg,
+        rgba(239, 68, 68, 0.24),
+        rgba(239, 68, 68, 0.24) 6px,
+        rgba(220, 38, 38, 0.34) 6px,
+        rgba(220, 38, 38, 0.34) 12px
+    );
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+}
